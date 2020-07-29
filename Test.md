@@ -1,1 +1,1 @@
-[Link Test](paypay://paymentdetail?orderid=hogehoge&type=type)
+<a href="paypay://paymentdetail?orderid=hogehoge&type=type">Link Test</a>
