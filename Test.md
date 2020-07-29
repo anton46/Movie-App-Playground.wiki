@@ -1,0 +1,1 @@
+[Link Test](paypay://paymentdetail?orderid=hogehoge&type=type)
