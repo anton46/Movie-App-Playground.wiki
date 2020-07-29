@@ -1,1 +1,0 @@
-<a href="paypay://paymentdetail?orderid=hogehoge&type=type">Link Test</a>
